@@ -1,0 +1,621 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa00;
+    color: #333;
+}
+
+/* ==========================================
+   NAVBAR (HEADER ATAS)
+   ========================================== */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: black;
+    box-shadow: none !important;
+    z-index: 1000;
+    padding: 15px 0;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0 40px;
+}
+
+/* 3 LOGO KIRI */
+/* Container pembungkus logo */
+.logo-group {
+    display: flex;             /* Mengatur logo berjejer kesamping */
+    align-items: center;        /* Menyetarakan posisi tengah secara vertikal */
+    gap: 5px;                 /* Jarak antar logo (bisa disesuaikan) */
+    background: transparent !important;
+}
+
+/* Pengaturan untuk setiap logo agar ukurannya setara */
+.logo-group img,
+.nav-logo {
+    height: 50px !important;    /* Atur tinggi yang sama untuk SEMUA logo */
+    width: auto !important;     /* Lebar otomatis menyesuaikan agar tidak gepeng/distorsi */
+    object-fit: contain;        /* Memastikan gambar tetap proporsional */
+    display: block;
+}
+
+/* MENU NAVIGASI KANAN */
+.nav-white-box {
+    background: transparent !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #ffffff !important;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #ff9800 !important;
+}
+
+/* DROPDOWN MENU */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: rgba(20, 20, 20, 0.95);
+    min-width: 150px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    border-radius: 6px;
+    padding: 8px 0;
+    z-index: 100;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 8px 16px;
+    font-size: 12px;
+    color: #ffffff !important;
+    text-shadow: none;
+}
+
+.dropdown-content a:hover {
+    background-color: #333333;
+    color: #ff9800 !important;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.search-icon {
+    cursor: pointer;
+    font-size: 15px;
+    color: #ffffff !important;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+.bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 2;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.hero-content img {
+    max-width: 220px;
+    max-height: 220px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 15px;
+    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.5));
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+    background: none;
+    padding: 0;
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    font-weight: 300;
+    margin-bottom: 25px;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #e65100;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 13px;
+    box-shadow: 0 4px 15px rgba(230, 81, 0, 0.5);
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #ff9800;
+    transform: translateY(-2px);
+}
+
+
+/* ==========================================
+   SEKSI LAINNYA
+   ========================================== */
+.section-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+.bg-light {
+    background-color: #eef2f5;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 2rem;
+    color: #222;
+}
+
+.underline {
+    width: 60px;
+    height: 4px;
+    background-color: #e65100;
+    margin: 8px auto 0;
+    border-radius: 2px;
+}
+
+.profile-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.empty-box {
+    border: 2px dashed #ccc;
+    padding: 40px;
+    text-align: center;
+    color: #777;
+    border-radius: 8px;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.news-card {
+    background: white;
+    border: 2px solid #e65100;
+    border-radius: 8px;
+    padding: 20px;
+    transition: transform 0.3s;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+}
+
+.news-badge {
+    display: inline-block;
+    background-color: #e65100;
+    color: white;
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.news-date {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 12px;
+}
+/* ==========================================
+   STYLE SECTION ALAMAT SEKOLAH / PRE-FOOTER
+   ========================================== */
+.school-info-footer {
+  background-color: #1a1a1a; /* Warna gelap menyatu dengan footer */
+  color: #ffffff;
+  padding: 40px 20px;
+  border-top: 4px solid #f36c21; /* Garis pembatas oranye sesuai tema kartu */
+}
+
+.info-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.info-box {
+  flex: 1 1 300px; /* Otomatis menyesuaikan layar (Responsive) */
+}
+
+.info-box h3 {
+  color: #f36c21; /* Warna judul oranye */
+  margin-bottom: 15px;
+  font-size: 1.25rem;
+  border-bottom: 2px solid #333333;
+  padding-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.info-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.info-box ul li, 
+.info-box p {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #cccccc;
+}
+
+.info-box strong {
+  color: #ffffff;
+}
+
+/* Penyesuaian Tampilan untuk Layar HP */
+@media (max-width: 768px) {
+  .info-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+footer {
+    background-color: #1a1a1a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+
+    /* Styling untuk Link Wrapping pada Card Berita */
+.news-card-link {
+    text-decoration: none; /* Menghilangkan garis bawah link */
+    color: inherit;        /* Mengikuti warna teks asli */
+    display: block;        /* Membuat link memenuhi area card */
+}
+
+.news-card-link:hover .news-card {
+    cursor: pointer;
+    transform: translateY(-5px); /* Efek sedikit terangkat saat di-hover */
+    transition: all 0.3s ease;
+}
+
+
+    /* 3. Keyframe Animasi Melayang untuk Logo Tengah */
+    @keyframes floatLogo {
+        0% {
+            transform: translateY(0px);
+            filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.6));
+        }
+
+        50% {
+            transform: translateY(-12px);
+            filter: drop-shadow(0 15px 20px rgba(255, 152, 0, 0.4));
+        }
+
+        100% {
+            transform: translateY(0px);
+            filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.6));
+
+        }
+    }
+
+/* STYLING KHUSUS UNTUK DETAIL BERITA & PRESTASTI
+/* Teks navbar khusus halaman detail atau halaman latar putih */
+.navbar-dark-text .nav-menu ul li a {
+    color: #333333 !important; /* Mengubah warna teks menjadi gelap */
+    font-weight: 600;
+}
+
+.navbar-dark-text .nav-menu ul li a:hover {
+    color: #ff6b00 !important; /* Warna saat di-hover (oranye) */
+}
+
+.berita-img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.news-card-link{
+    color: blue;
+    text-decoration: underline;
+}
+
+/* ==========================================
+   SAMBUTAN KEPALA SEKOLAH
+========================================== */
+
+.kepsek-section{
+    width:100%;
+    padding:90px 8%;
+    background:#fff;
+}
+.kepsek-container{
+    display:flex;
+    align-items:center;
+    gap:60px;
+}
+.kepsek-image{
+    flex:1;
+    text-align:center;
+}
+.kepsek-image img{
+    width:100%;
+    max-width:420px;
+    border-radius:18px;
+    box-shadow:0 15px 35px rgb(255, 117, 4);
+}
+.kepsek-content{
+    flex:1.2;
+}
+.kepsek-content .subtitle{
+    color:#f26b00;
+    font-weight:700;
+    letter-spacing:2px;
+    font-size:14px;
+}
+.kepsek-content h2{
+    margin-top:10px;
+    font-size:42px;
+    color:#222;
+}
+.kepsek-content h3{
+    margin:18px 0;
+    color:#f26b00;
+    font-size:25px;
+}
+.kepsek-content p{
+    margin-bottom:18px;
+    color:#555;
+    line-height:1.9;
+    text-align:justify;
+}
+.kepsek-btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:14px 35px;
+    background:#f26b00;
+    color:#fff;
+    text-decoration:none;
+    border-radius:50px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+.kepsek-btn:hover{
+    background:#d95e00;
+    transform:translateY(-3px);
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+.kepsek-container{
+    flex-direction:column;
+    text-align:center;
+}
+.kepsek-content p{
+    text-align:center;
+}
+.kepsek-content h2{
+    font-size:34px;
+}
+.kepsek-content h3{
+    font-size:22px;
+}
+}
+
+/*====================================
+LAYANAN ASPIRASI
+====================================*/
+
+.layanan-section{
+    padding:70px 8%;
+    background:#f8f9fa;
+}
+
+.judul-layanan{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.judul-layanan h2{
+    color:#f05a00;
+    font-size:38px;
+    margin-bottom:15px;
+}
+
+.judul-layanan p{
+    max-width:750px;
+    margin:auto;
+    color:#666;
+    line-height:1.8;
+}
+
+.layanan-wrapper{
+    display:flex;
+    gap:35px;
+    flex-wrap:wrap;
+}
+
+.form-box{
+
+    flex:2;
+    background:#fff;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.info-box{
+    flex:1;
+    background:#1e1e1e;
+    color:white;
+    padding:35px;
+    border-radius:15px;
+}
+.info-box h3{
+    margin-bottom:25px;
+    color:#ff6a00;
+}
+.info-item{
+    margin-bottom:25px;
+    line-height:1.8;
+}
+.info-item strong{
+    display:block;
+    margin-bottom:5px;
+}
+.input-group{
+    margin-bottom:20px;
+}
+.input-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+.input-group input,
+.input-group select,
+.input-group textarea{
+    width:100%;
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    outline:none;
+    transition:.3s;
+    font-size:15px;
+}
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus{
+    border-color:#ff6a00;
+}
+
+.rating{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.rating label{
+    cursor:pointer;
+    font-size:15px;
+}
+
+button{
+    width:100%;
+    background:#ff6a00;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:8px;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#d94f00;
+}
+
+@media(max-width:900px){
+
+    .layanan-wrapper{
+        flex-direction:column;
+    }
+}
